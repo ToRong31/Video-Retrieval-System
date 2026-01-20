@@ -94,7 +94,7 @@ The system provides an intuitive web-based interface for video retrieval with th
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/NgDinhKhoi0709/Video-Retrieval-System.git
+git clone https://github.com/ToRong31/Video-Retrieval-System.git
 cd Video-Retrieval-System
 ```
 
